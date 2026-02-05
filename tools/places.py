@@ -1,6 +1,9 @@
 import os
 import requests
 from schemas import PlacesResult, Place
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 def search_places(city: str, query: str = "cafe") -> PlacesResult:

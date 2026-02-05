@@ -1,6 +1,9 @@
 import os
 import requests
 from schemas import WeatherResult
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 def get_weather(city: str) -> WeatherResult:
